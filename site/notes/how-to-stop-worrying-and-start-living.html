@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Stop Worrying and Start Living · my notes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#2a6f97; --fg:#f6f1e7; --paper:#f5efe4; --ink:#2a2118; --soft:#6b5d4f; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:Fraunces,Georgia,serif; font-size:18px; line-height:1.65; }
+  .hero { background:var(--bg); color:var(--fg); padding:28px 24px 50px; }
+  .hero .in { max-width:760px; margin:0 auto; display:flex; gap:32px; align-items:center; flex-wrap:wrap; }
+  .hero img { width:150px; border-radius:3px 8px 8px 3px; box-shadow:0 14px 30px rgba(0,0,0,.35); }
+  .back { font-family:"DM Sans",sans-serif; color:var(--fg); opacity:.85; text-decoration:none; font-size:14px; display:block; max-width:760px; margin:0 auto 26px; }
+  .eyebrow { font-family:"DM Sans",sans-serif; text-transform:uppercase; letter-spacing:.2em; font-size:12px; opacity:.85; }
+  h1 { font-size:clamp(34px,5vw,52px); line-height:1.05; margin:8px 0 6px; font-weight:600; }
+  .author { font-style:italic; font-size:20px; opacity:.9; }
+  .btn { display:inline-block; margin-top:16px; font-family:"DM Sans",sans-serif; font-weight:600; font-size:14px; text-decoration:none;
+         background:var(--fg); color:var(--bg); padding:10px 18px; border-radius:999px; }
+  main { max-width:760px; margin:0 auto; padding:36px 24px 80px; }
+  .stars { font-size:26px; letter-spacing:4px; color:#b23a2b; margin:0; }
+  .still { font-family:"DM Sans",sans-serif; background:#efe5d4; padding:12px 16px; border-radius:10px; }
+  blockquote.review { margin:12px 0 30px; padding:18px 22px; background:#fffaf2; border-left:4px solid var(--bg); border-radius:0 10px 10px 0; font-style:italic; }
+  blockquote.review p { margin:0 0 10px; } blockquote.review p:last-child { margin:0; }
+  nav.toc { font-family:"DM Sans",sans-serif; font-size:14px; display:flex; flex-wrap:wrap; gap:8px; margin:0 0 30px; }
+  nav.toc a { color:var(--ink); text-decoration:none; background:#efe5d4; padding:5px 12px; border-radius:999px; }
+  nav.toc a:hover { background:var(--bg); color:var(--fg); }
+  h2 { font-size:28px; margin:44px 0 6px; padding-top:10px; border-top:1px solid #e2d5bf; font-weight:600; scroll-margin-top:20px; }
+  h3 { font-size:21px; margin:26px 0 6px; font-weight:600; }
+  p.lead em { color:var(--soft); }
+  ul.notes { padding-left:22px; margin:10px 0; }
+  ul.notes li { margin:10px 0; }
+  ul.notes li::marker { color:var(--bg); }
+  ul.notes ul.notes { margin:6px 0; }
+  .mark { background:linear-gradient(transparent 45%, #ffe08a 45%); padding:0 2px; }
+  blockquote.quote { margin:22px 0; padding:4px 0 4px 22px; border-left:3px solid var(--bg); font-style:italic; color:#3d3126; }
+  blockquote.quote p { margin:0 0 12px; }
+  p.indent1, p.indent2 { margin-left:22px; color:#3d3126; }
+  .end { text-align:center; font-size:30px; color:var(--bg); margin-top:50px; }
+</style>
+</head>
+<body>
+<div class="hero">
+  <a class="back" href="../../index.html">← back to my shelf</a>
+  <div class="in">
+    <img src="../covers/how-to-stop-worrying-and-start-living.jpg" alt="">
+    <div>
+      <div class="eyebrow">My notes on</div>
+      <h1>How to Stop Worrying and Start Living</h1>
+      <div class="author">Dale Carnegie</div>
+      <a class="btn" href="../../01-fell-in-love/ebooks/How%20to%20Stop%20Worrying%20and%20Start%20Living%20Notes.epub" download>📱 Get the ebook for Apple Books</a>
+    </div>
+  </div>
+</div>
+<main>
+  <p class="stars">★★★★☆</p><blockquote class="review"><p>More of a 4.5, small but quite long book. Timeless wisdom, everyone is bound to find something here.<br>my very favorite:</p><p>&quot;Live in daty tight compartments. Anyone can carry his burden, however hard, until nightfall. Anyone can do his work, however hard for one day. Anyone can live sweetly, patiently, purely, till the sun goes down. And this is all that life really means.&quot;</p><p>Too many pieces of advice, I don&#x27;t think this is meant as a read and done, but something to be referenced. Best thing i found to do, summarize into short notes you can peruse through every so often.</p></blockquote>
+  <nav class="toc"><a href="#s0">Rule 1</a><a href="#s29">Rule 2</a><a href="#s36">Rule 3</a><a href="#s44">Analyze and solve worry</a><a href="#s63">Crowd worry out of your mind</a><a href="#s72">Don’t sweat the small stuff</a><a href="#s80">The law of averages</a><a href="#s85">Cooperate with the inevitable</a><a href="#s98">Put a stop loss order on your worries</a><a href="#s110">Don’t try to saw sawdust</a><a href="#s117">Cultivating a mental attitude that will bring you peace and happiness</a><a href="#s142">The high cost of getting even</a><a href="#s154">Ingratitude, expecting gratitude</a><a href="#s161">Would you take a million dollars for what you have</a><a href="#s169">Find yourself, Be yourself</a><a href="#s180">If life hands you a lemon, try to make lemonade</a><a href="#s184">Curing depression</a><a href="#s191">Conquering worry</a><a href="#s201">Criticisms</a><a href="#s210">Be your own critic, keep a record of fool things you have done (post mortem analysis)</a><a href="#s216">REST</a><a href="#s226">Avoid fatigue and keep looking young</a><a href="#s232">Good working habits</a><a href="#s242">Banish boredom</a><a href="#s249">Stop worrying about insomnia</a><a href="#s257">People stories</a></nav>
+  <h2 id="s0">Rule 1</h2>
+<p class="lead"><em>Live in day tight compartments, now till bedtime</em></p>
+<ul class="notes"><li>
+Our main business is not to see what lies dimly at a distance, but to do what lies clearly at hand
+</li><li>
+Do todays work superbly today
+</li><li>
+Drive a nail and clinch it so faithfully that you can wake up in the night and think of your work with satisfaction - a work at which you would not be ashamed to invoke the muse. So will help you God, so only.
+</li><li>
+Todays bread is the only bread you can possibly eat
+</li><li>
+By all means take thought for tomorrow (careful thought, planning and preparation which deals with cause and effect and leads to logical constructive planning) But have no anxiety (bad thinking that leads to tension and nervous breakdown)
+</li><li>
+One task at a time, slowly, evenly
+</li><li>
+Anyone can carry his burden, however hard until nightfall. Anyone can do his work however hard for one day. Anyone can live sweetly, patiently, lovingly, purely till the sun goes down
+</li><li>
+Live the only time you can, now until bedtime
+</li><li>
+Tomorrow, do thy worst, I have lived today
+</li><li>
+Stop dreaming of a magical rose garden over the horizon, roses are blooming right outside your window
+</li><li>
+Your life is full of terrible misfortune, most of which will never happen
+</li><li>
+Today is your most precious possession, your only true possession
+</li><li>
+The load of tomorrow, added to that of yesterday, carried today, makes the strongest falter. Quit trying to wash todays dishes and yesterdays and dishes that aren’t even dirty yet
+</li><li>
+Dorothy Dix’s way
+<ul class="notes"><li>
+I stood yesterday, I can stand today. And I will not permit myself to think about what might happen tomorrow
+</li><li>
+Live each day as it comes, don’t borrow dread from tomorrow. When the time comes I so fear, the strength and wisdom to meet it will be given to me
+</li><li>
+Don’t expect too much of people. Take men as they are.
+<ul class="notes"><li>
+“But Jesus would not entrust himself to them, for He knew all men. He did not need a mans testimony about man [superficial and fickle nature] for he knew what was in a man”.
+</li><li>
+Marcus Aurelius - “The people I deal with today will be meddling, ungrateful, arrogant, dishonest, jealous and surly. They are like this because they can not tell good from evil. But I have seen the beauty of good, and the ugliness of evil, and have recognized that the wrong doer has a nature related to my own- not of the same blood or birth, but the same mind, and possessing a share of the divine. And so none of them can hurt me. No one can implicate me in ugliness. Nor can I feel angry at my relative, or hate him. We were born to work together like feet, hands and eyes, like two rows of teeth, upper and lower. To obstruct each other is unnatural. To feel anger at someone, to turn your back on him: these are obstructions.
+<ul class="notes"><li>
+All humans share a rational, divine nature → we are kin
+</li><li>
+But some people fail to use that nature well → they act badly.
+</li><li>
+Their ignorance (not malice) causes their behavior.
+</li><li>
+Since I understand the difference between good and evil, I won’t let their confusion drag me down.
+</li><li>
+So I have no reason to hate them — they are misguided relatives, not enemies.
+</li><li>
+“You and someone else both have eyes. You can both see. But if the other person is in a dark room, they’ll bump into furniture. It doesn’t mean they don’t have eyes — it means they lack light.”
+</li></ul>
+</li></ul>
+</li><li>
+A sense of humor, laugh it out. If you have to either cry or laugh, laugh! Remember rule no. 6 - “Don’t take yourself so goddamn seriously!”.
+</li><li>
+Try laughing at some of your silliest worries, see if you can’t laugh them out of existence.
+</li></ul>
+</li></ul>
+<h2 id="s29">Rule 2</h2>
+<p class="lead"><em>Be willing to have it so, when you have accepted the worst, you have nothing more to lose, automatically you have everything to gain</em></p>
+<h3>Example</h3>
+<p class="lead"><em>Sick man with ulcers on his death bed</em></p>
+<ul class="notes"><li>
+What’s the worst that can possibly happen - I die
+</li><li>
+Prepare for acceptance if you have to - I’ll carry my casket on my next endeavor, I’ll talk to my family and those traveling with, in preparation for death. I will die, I am not dead
+</li><li>
+Improve on the worst - get utmost enjoyment out of life for the short time left
+</li></ul>
+<h2 id="s36">Rule 3</h2>
+<p class="lead"><em>Those who don’t know how to fight worry die young, say no to worry wrinkles, babe!</em></p>
+<ul class="notes"><li>
+Be willing to take affairs into your hands but not into your liver and lungs
+</li><li>
+Relaxation and recreations - Health and happiness will be yours
+<ul class="notes"><li>
+The most relaxing forces are a healthy religion, sleep, music, and laughter.
+</li><li>
+Have faith in God, learn to sleep well, love good music, see the funny side of life
+</li></ul>
+</li><li>
+In addition to destroying your health, worry will age, sour and destroy your looks
+</li><li>
+The lord may forgive your sins, the nervous system never does (The body keeps score)
+</li></ul>
+<h2 id="s44">Analyze and solve worry</h2>
+<h3>Personal Problems</h3>
+<ul class="notes"><li>
+Get the facts - You can’t solve intelligently without the facts. If you have a problem to be faced at 3 o’clock next Tuesday, concentrate on getting facts, by Tuesday, the problem will have solved itself
+</li><li>
+There is no expedient which a man will not resort to avoid the labor of thinking- If he bothers with facts, he hunts of facts to justify our acts (fit in conveniently with out wishful thinking and prejudices. “Everything that is in agreement with our personal desires seems true, everything that is not puts us into a rage.”If you assumed 2+2=5, you’d have much trouble trying to solve a second grade arithmetic problem. Keep out emotions, seek facts in an impartial objective manner
+<ul class="notes"><li>
+Pretend this is not your problem, a friends, seek facts to help her solve it
+</li><li>
+Pretend you are the other parties lawyer, now argue their side
+</li><li>
+write down your friends side and the other parties side, the truth lies somewhere in between these 2 extremities
+</li></ul>
+</li><li>
+Problem well stated is a problem well solved
+</li><li>
+William James technique - Write down the answer to
+<ul class="notes"><li>
+What am I worrying about - state your problem well/clearly
+</li><li>
+What can I do about it - Write down all available courses of action
+</li><li>
+What are you going to do about it - Select your most efficient course of action
+</li><li>
+When will you start doing it? - Add timeline to course of action
+</li></ul>
+</li><li>
+Once decision and execution strategy is reached, dismiss all responsibility to care about the outcome. Don’t stop to reconsider, don’t hesitate, don’t worry and try to retrace your steps, don’t lose yourself in self doubt, don’t keep looking back over your shoulder. There comes a time when more thinking and investigation are harmful, Decide, act, never look back!
+</li></ul>
+<h3>Business problems</h3>
+<ul class="notes"><li>
+What is the problem - What specifically and concretely the real problem is
+</li><li>
+What is the cause of the problem - Find out clearly the conditions which lay at the root of the problem
+</li><li>
+What are all the possible solutions of the problem
+</li><li>
+What solution do you suggest / recommend
+</li></ul>
+<h2 id="s63">Crowd worry out of your mind</h2>
+<p class="lead"><em>JUST DO SOMETHING</em></p>
+<ul class="notes"><li>
+It is difficult to worry while doing something that requires planning and thinking. (Too busy, no time for worry)
+</li><li>
+It is utterly impossible for any human mind no matter how brilliant, to think of more than one thing at a time.
+</li><li>
+I must lose myself in action, lest I wither in despair
+</li><li>
+Nature rushes in to fill the vacant mind with emotions
+</li><li>
+Without purpose, the days would have ended, as such days always end, in disintegration.
+</li><li>
+Sometimes, worry is just a habit.
+</li><li>
+The secret of being miserable is have the leisure to bother about whether you are happy or not. Don’t bother to think about it, spit on your hands and get busy.
+</li></ul>
+<h2 id="s72">Don’t sweat the small stuff</h2>
+<p class="lead"><em>Life is too short to be little, don’t allow yourself to be upset by small things you should despise and forget</em></p>
+<ul class="notes"><li>
+We often face major disasters bravely and let the small stuff get us down.”Harry Vane facing execution, was not pleading for his life but pleading with the executioner not to hit the painful boil on his neck”
+</li><li>
+Little things have the power to drive even disciplined men to the edge of insanity and cause half of the heartaches in the world.
+</li><li>
+Very few of us are cruelly and greatly wronged, it is the small blows to our esteem, the indignities, the little jolts to our vanity, which cause half the heartaches in the world.
+</li><li>
+The law does not concern itself with trivialities, and neither should the worrier if he wants peace of mind
+</li><li>
+Petty worries- we dislike them and get into a stew, all because we exaggerate their importance.
+</li><li>
+“The mosquitos were enough to drive a saint insane. But they couldn’t triumph over Charles sniffed. While waiting for us, he cut a limb off an aspen tree- and made a whistle of it. When we arrived, was he cussing the mosquitos? No, he was playing his whistle. I have kept that whistle as a memento of a man who knew how to put trivialities in their place.”
+</li></ul>
+<h2 id="s80">The law of averages</h2>
+<p class="lead"><em>Maybe I don’t exist in the future I am so worried about - What are the odds against this thing happening at all?</em></p>
+<ul class="notes"><li>
+How do I know this thing I am worrying about will actually come to pass.
+</li><li>
+Examine the record and see what basis there is if any for what you are worrying about actually occur
+</li><li>
+99% of the things you worry about will never happen
+</li></ul>
+<h2 id="s85">Cooperate with the inevitable</h2>
+<p class="lead"><em>It is so, it cannot be otherwise, be willing to have it so. Bend with the inevitable or resist and break!</em></p>
+<ul class="notes"><li>
+Accept the inevitable, then get busy and pick up the pieces
+</li><li>
+We can accept almost any situation if we have to, adjust to and forget about it
+</li><li>
+Do not cry for the moon, nor over spilt milk
+</li><li>
+If it has to be done, I can not escape it, take it with grace, its the only way to lessen your suffering
+</li><li>
+“It is not miserable to be blind, it is only miserable not to be able to endure blindness”
+</li><li>
+“Oh to confront night, storms, hungers, ridicule, accident, rebuffs as the trees and animals do
+</li><li>
+Fatalism is bowing down to all adversities that come our way. If there is a chance you can save a situation, fight! But if common sense tells you that you are up against something that is so and can not be otherwise, in the name of your sanity, don’t look before and after and pine for what is not
+</li><li>
+“For every ailment under the sun, there is a remedy or there is none, if there be one try to find it, if there be none never mind it”
+</li><li>
+No man living can possibly figure out what happens in the future, cease worrying about things beyond the power of your will
+</li><li>
+Try to bear lightly what needs must be
+</li><li>
+“God grant me the serenity, To accept the things I can not change, The courage to change the things I can, And the wisdom to know the difference”
+</li></ul>
+<h2 id="s98">Put a stop loss order on your worries</h2>
+<p class="lead"><em>Decide how much anxiety a thing is worth - refuse to give it anymore. How cheap is your peace?</em></p>
+<ul class="notes"><li>
+Don’t play a game you don’t know about, first find out what its all about, excellence can not be dependent on mere chance or lack
+</li><li>
+Put a stop loss order, this situation is worth x, no more. X- cost is the amount of life required to be exchanged for it immediately or in the long run
+</li><li>
+A man doesn’t have the time to spend half his life in quarrels
+</li><li>
+Your complaining about it half a century after it happened is infinitely worse than what he did
+</li><li>
+Don’t cheapen your peace of mind, its too much of a price to pay
+</li><li>
+Great part of the miseries of mankind are brought upon them by the false estimates they have made on the false value of things “paid too much for a whistle”
+</li><li>
+If something is costing too much life:
+<ul class="notes"><li>
+How much does this thing I am worrying about really matter to me?
+</li><li>
+At what point shall I set a stop-loss order on this worry and forget about it?
+</li><li>
+Exactly how much shall I pay for this whistle? Have I already paid more than it is worth?
+</li></ul>
+</li></ul>
+<h2 id="s110">Don’t try to saw sawdust</h2>
+<p class="lead"><em>Let the past bury its dead!</em></p>
+<ul class="notes"><li>
+Its foolish worrying because we can’t go back and change what happened 180 seconds ago, think about what you can do to modify its effects, that you can
+</li><li>
+The past - Can only be constructive by calmly analyzing our past mistakes and forgetting them
+</li><li>
+Don’t cry over spilt milk - That milk is gone, it’s down the drain. All the fussing and hair pulling won’t bring back a drop of it. Put thought and prevent the spill if you can, but if spilled, write it off, forget it and go on to the next thing.
+</li><li>
+Don’t cross your bridges until you come to them
+</li><li>
+You can saw sawdust. It’s over and done with. You can saw wrinkles on your face and ulcers in your stomach
+</li></ul>
+<h2 id="s117">Cultivating a mental attitude that will bring you peace and happiness</h2>
+<h3>Eight words that will transform your life</h3>
+<p class="lead"><em>Our life is what our thoughts make it - As a man thinketh in his heart, so is he</em></p>
+<ul class="notes"><li>
+A man is what he thinks all day long…how could he be possibly anything else
+</li><li>
+you are not what you think you are; but what you think, you are
+</li><li>
+Concern vs worry - concern means realizing what the problems are and calmly taking steps to meet them. Worrying means going around in maddening, futile circles
+</li><li>
+All causation is mind and every effect a mental phenomenon
+</li><li>
+No physical pain can exceed the excruciating pain of an agonized mind
+</li><li>
+He who conquers his spirit is mightier than he who conquers a city
+</li><li>
+All that needs changing is the focus of the lens of the camera which is the mind
+</li><li>
+The mind is its own place, and in itself. Can make a heaven of hell, a hell of heaven
+</li><li>
+We ought to be more concerned about removing wrong thoughts than tumors and abscesses in the body
+</li><li>
+You are hurt not by what happened but by your opinion of it
+</li><li>
+The sovereign voluntary path to cheerfulness, if lost, sit up cheerfully and act and speak as if cheerfulness was already there. Put on a big broad smile, throw back your shoulders, take a deep breath, sing your favorite song, whistle! It is impossible to stay gloomy and depressed while acting out opposite symptoms
+</li><li>
+Fight for happiness daily program
+<ul class="notes"><li>
+JUST FOR TODAY I will be happy
+</li><li>
+Just for today I will adjust myself to what is, take things, people and situations as they are, as they come
+</li><li>
+Just for today I will take care of my body
+</li><li>
+Just for today I will try to strengthen my mind
+</li><li>
+Just for today I will exercise my soul- A good deed and a thing I don’t want to do
+</li><li>
+Just for today I will be agreeable, no criticism, faultfinding, nor improving/regulating people
+</li><li>
+Just for today I will live today, Now till bedtime
+</li><li>
+Just for today I will write down what I expect to do, I will be on a program and do it
+</li><li>
+Just for today I will have a quiet half hour by myself to just be, I might think about God to put me in perspective
+</li><li>
+Just for today I will be unafraid to be happy, to enjoy beauty, to love and be loved.
+</li></ul>
+</li></ul>
+<h2 id="s142">The high cost of getting even</h2>
+<p class="lead"><em>Let no man force you to stoop low enough to hate him</em></p>
+<ul class="notes"><li>
+Heat not a furnace for your foe so hot, that it do singe yourself
+</li><li>
+Shun judgement and criticism, all of us are children of circumstances, conditions, environments, education, acquired habits and heredity molding men as they are and will forever be
+</li><li>
+If life had done to you what it has done to them, you would act exactly as they do, don’t judge or criticize a man until you have walked in his shoes at least 2 weeks
+</li><li>
+A soft answer turneth away wrath
+</li><li>
+To be wronged or robbed is nothing unless you continue to remember it.
+</li><li>
+A man is a fool who can’t be angry, but a man is wise who won’t be angry
+</li><li>
+Rejoice in the lord always, void of bitterness and offense.
+</li><li>
+Some experiences just don’t pay - your hate is not hurting them at all.
+</li><li>
+Refuse to get angry, it could kill you
+</li><li>
+Don’t let your beautiful face be wrinkled and hardened by hate, disfigured by resentment
+</li></ul>
+<h2 id="s154">Ingratitude, expecting gratitude</h2>
+<p class="lead"><em>You will never get gratitude or love by demanding it, stop asking for it and pour it out without hope of return. Give for the inner joy of giving.</em></p>
+<ul class="notes"><li>
+An angry man is always full of poison
+</li><li>
+gratitude is a fruit of great cultivations, you won’t find it among gross people
+</li><li>
+Ingratitude is natural like weeds, gratitude is like a rose, it has to be fed, watered, cultivated, loved and protected.
+</li><li>
+Stop expecting more thanks for your small favors than was given Jesus Christ
+</li><li>
+Today you will meet people who talk too much, selfish, egotistical and ungrateful. But I won’t be surprised or disturbed, for I couldn’t imagine a world without such people
+</li></ul>
+<h2 id="s161">Would you take a million dollars for what you have</h2>
+<p class="lead"><em>I had the blues because I had no shoes, Until upon the street I met a man who had no feet</em></p>
+<ul class="notes"><li>
+Two legs and you can walk
+</li><li>
+Fresh water and food
+</li><li>
+Would you sell both your eyes for a billion dollars? Your 2 legs, hands …..90% or even more is right in your life focus on that not the 10% that’s wrong
+</li><li>
+Count your blessings each morning, look at the best side each morning
+</li><li>
+To enjoy what you want after getting it, only the wisest can
+</li><li>
+Don’t be too blind to see, too satiated to enjoy
+</li></ul>
+<h2 id="s169">Find yourself, Be yourself</h2>
+<p class="lead"><em>Your uniqueness is your greatest advantage, Be yourself, you can’t possibly be anything or anyone else</em></p>
+<blockquote class="quote"><p>“<em>If a man is called to be a street sweeper, he should sweep streets even as a Michelangelo painted, or Beethoven composed music or Shakespeare wrote poetry. He should sweep streets so well that all the hosts of heaven and earth will pause to say, 'Here lived a great street sweeper who did his job well. - Martin Luther King Jr. Be the best of whatever you are</em>”"</p></blockquote>
+<ul class="notes"><li>
+Quit trying to fit yourself into a pattern to which you don’t conform
+</li><li>
+Nobody is as miserable as one who longs to be somebody and something other than the person he is in body and mind
+</li><li>
+You won’t get anywhere playing the ape. You can’t be a parrot, stop pretending to be what we aren’t, the world has experienced parrots already
+</li><li>
+Never before has there been anybody exactly like you and never again will there be, stop diluting your uniqueness
+</li><li>
+If you keep conforming you might be a second rate other, but if you insist on being yourself, someday you’ll be a first rate you
+</li><li>
+You can only sing what you are, paint only what you are. For better or worse, cultivate your own little garden, play your own instrument in the orchestra of life.
+</li><li>
+Envy is ignorance, imitation is suicide…take yourself for better or worse as your portion
+</li></ul>
+<blockquote class="quote"><p>“<em>If you can’t be a pine on the top of the hill,</em><br/><em>Be a scrub in the valley - But be</em><br/><em>The best little scrub by the side of the hill</em><br/><em>Be a bush, if you can’t be a tree</em></p><p><em>If you can’t be a bush, be a bit of the grass</em><br/><em>And some highway happier make</em><br/><em>If you can’t be a muskie, then just be a bass</em><br/><em>But the loveliest bass in the lake</em></p><p><em>We can’t all be captains, we’ve got to be crew</em><br/><em>There’s something for all of us here</em><br/><em>There’s big work to do and there’s lesser to do</em><br/><em>And the task we must do is the near</em></p><p><em>If you can’t be a highway, then just be a trail</em><br/><em>If you can’t be the sun, be a star</em><br/><em>It isn’t by size that you win or you fail</em><br/><em>Be the best of whatever you are</em>”</p></blockquote>
+<h2 id="s180">If life hands you a lemon, try to make lemonade</h2>
+<p class="lead"><em>Two men looked out from prison bars, one saw the mud, the other saw the stars</em></p>
+<ul class="notes"><li>
+Any fool can capitalize on their gains, profit from your losses
+</li><li>
+Try, you may succeed and even if you don’t, the mere attempt is your win.
+</li></ul>
+<h2 id="s184">Curing depression</h2>
+<p class="lead"><em>Forget your own unhappiness, try to create a little happiness for others- A bit of fragrance always clings to the hand that gives roses!</em></p>
+<ul class="notes"><li>
+Never do anything you don’t like- Eliminate I can’t and I have to -&gt; I choose to, I choose not to, I will, I won’t.
+<ul class="notes"><li>
+Martha beck says it better. Caesar’s wife says don’t go to the senate, I had a horrible nightmare, you’re gonna get stabbed, the guy comes to get him, he says “ Go tell the council, Caesar will not come, that I can not is false, that I dare not falser still. No, go tell the council, Caesar will not come”
+<ul class="notes"><li>
+Every verbal thing that we say that’s not true hurts our psyche and bodies. Know what you really know, Feel what you really feel, Say what you really mean, Do what you really want
+</li></ul>
+</li><li>
+Do a deed that brings a smile of joy to the face of another
+</li><li>
+“I shall pass this way once. Therefore any good that I can or any kindness that I can show- let me do it now. Let me not defer nor neglect it, for I shall not pass this way again!”
+</li></ul>
+</li></ul>
+<h2 id="s191">Conquering worry</h2>
+<p class="lead"><em>Pray, always, about anythings and everything, articulate it to God. Stop forfeiting your peace, stop bearing needless pain, take it to the lord in prayer</em></p>
+<ul class="notes"><li>
+Man is not made to understand life but to live it
+</li><li>
+Wait a minute, why so seemingly fast, yet so slow, pause, acquire some perspective.
+</li><li>
+I alone can be defeated, but with God? Residing inside me, c’mon. Very few men come anywhere near exhausting the resources dwelling in them, there are deep wells of strength in me, never used
+</li><li>
+Prayer
+<ul class="notes"><li>
+Helps put into words exactly what is troubling us
+</li><li>
+Gives us a sense of sharing our burdens, not being alone
+</li><li>
+It’s a first step toward action
+</li></ul>
+</li></ul>
+<blockquote class="quote"><p>“<em>Lord make me an instrument of thy peace.</em><br/><em>Where there is hatred, let me sow love.</em><br/><em>Where there is injury, pardon.</em><br/><em>Where there is doubt, faith.</em><br/><em>Where there is despair, hope.</em><br/><em>Where there is darkness, light.</em><br/><em>Where there is sadness, joy.</em><br/><em>O divine master, grant that I may not so much seek:</em><br/><em>To be consoled as to console,</em><br/><em>To be understood as to understand,</em><br/><em>To be loved as to love,</em><br/><em>For it is in giving that I receive.</em><br/><em>It is in pardoning that I am pardoned.</em><br/><em>And, it is in dying that I am born into eternal life.”</em></p></blockquote>
+<h2 id="s201">Criticisms</h2>
+<p class="lead"><em>Unjust criticism is often a disguised compliment, No-one kicks a dead dog! JUST LAUGH!</em></p>
+<ul class="notes"><li>
+When kicked and criticized remember it gives them a feeling of importance
+</li><li>
+Vulgar people take a huge delight in the faults and follies of great men
+</li><li>
+It is impossible not to believe what you want to believe
+</li><li>
+People are too selfish to be thinking about me, they are thinking about themselves, their headache would be 1000 times more important than news of my death
+</li><li>
+Do what you feel in your heart is right- you’ll be criticized anyway. You’ll be “damned if you do, and damned if you don’t”
+</li><li>
+If you get above the crowd, you’ll be criticized. Stay with the crowd or get used to criticism
+</li><li>
+Do the very best you can, put up your old umbrella and let the rain of criticism drain off you, or let it run down your neck and have a good laugh about it
+</li></ul>
+<h2 id="s210">Be your own critic, keep a record of fool things you have done (post mortem analysis)</h2>
+<p class="lead"><em>I have played a fool and have erred exceedingly!</em></p>
+<ul class="notes"><li>
+No-one but myself can be blamed for my fall
+</li><li>
+What mistakes did I make this time? What did I do right? How could I have improved, What lessons can I learn?
+</li><li>
+Every man is a damn fool for at least 5 minutes every day, don’t exceed that limit!
+</li><li>
+If my critic had known about all my other faults, he would have criticized me much more severely
+</li></ul>
+<h2 id="s216">REST</h2>
+<p class="lead"><em>Rest often, rest before you get tired. Don’t make things unnecessarily hard, say no to wrinkles</em></p>
+<ul class="notes"><li>
+Tim Ferriss “Life doesn’t have to be so damn hard. It really doesn’t. I have spent too much time convincing myself that life has to be hard.”
+</li><li>
+Don’t stand when you can sit, don’t sit when you can lie down
+</li><li>
+Hard work doesn’t necessarily require a feeling of effort to be well done
+</li><li>
+Learn to relax while working
+</li><li>
+Relax in odd moments, go limp like an old sock
+</li><li>
+Work as much as possible in a comfortable position.
+</li><li>
+Check, Am I making my work harder than it actually is?
+</li><li>
+If I am tired, it’s not the mental work but the way I have done my work, The brain is utterly tireless, 8 or 12 hours, it can work as well and swiftly.
+</li></ul>
+<h2 id="s226">Avoid fatigue and keep looking young</h2>
+<ul class="notes"><li>
+Keep “inspirational reading” notes, when your spirits are plunging, look through!
+</li><li>
+Don’t dwell too long on others shortcomings, look for their virtues
+</li><li>
+Get interested in people, wouldn’t it be lovely to find out what their lives are like?
+</li><li>
+Make up a schedule for tomorrow’s work before you go to bed
+</li><li>
+Avoid tension and fatigue- Remember rule no 6!
+</li></ul>
+<h2 id="s232">Good working habits</h2>
+<ul class="notes"><li>
+Clear your desk of all papers except those relating to the problem at hand
+<ul class="notes"><li>
+Order is heavens first law
+</li><li>
+Where to keep all your unfinished business, FINISHED!
+</li></ul>
+</li><li>
+Do things in order of importance
+<ul class="notes"><li>
+Two priceless abilities - To think and to do things in order of importance (prioritize?!)
+</li><li>
+At the very least, some plan to do first things first
+</li></ul>
+</li><li>
+When you face a problem, and have the facts necessary to make a decision, solve it there and then. Don’t keep putting off decisions
+</li><li>
+Learn to organize, Deputize, and supervise
+<ul class="notes"><li>
+To what end are you insisting on doing everything yourself? Wrinkles and overwhelm?
+</li></ul>
+</li></ul>
+<h2 id="s242">Banish boredom</h2>
+<ul class="notes"><li>
+Might you be exhausted because you are bored with your work and life?
+</li><li>
+Sam Harris - “Boredom as a lack of awareness”
+</li><li>
+Boredom may tire your far more than the strenuous work involved
+</li><li>
+Exhausted because you are not interested
+</li><li>
+Where your interests are, there your energy is also
+</li><li>
+If you do your work as if you really enjoy it, you enjoy it to some extent
+</li></ul>
+<h2 id="s249">Stop worrying about insomnia</h2>
+<ul class="notes"><li>
+Nature will take care of you! You want to sleep, maybe you can’t, when you need to, you will!
+</li><li>
+No-one knows how many hours of sleep each individual requires
+</li><li>
+If you can’t sleep, get up, work or read till you get sleepy
+</li><li>
+No-one was ever killed by lack of sleep, worrying about insomnia causes far more damage than sleeplessness
+</li><li>
+Can’t sleep, Try prayer!, let God and let go. Try some psalms, or calm sleep stories!
+</li><li>
+Get yourself so physically tired you can’t stay awake.
+</li><li>
+Relax your body
+</li></ul>
+<h2 id="s257">People stories</h2>
+<p class="lead"><em>Lessons</em></p>
+<ul class="notes"><li>
+Today is the tomorrow you worried about yesterday. The thing I am worrying about, How do I know it will happen?
+</li><li>
+He that sent me is with me - the father hath not left me alone
+<ul class="notes"><li>
+My God will show me the way, I’ll know when I need to know.
+</li></ul>
+</li><li>
+Read history. Try to get the viewpoint of 10000 years ago, see how trivial your problems are in terms of eternity
+</li><li>
+I am currently living in many things I earnestly prayed about
+</li><li>
+Banishing worry
+<ul class="notes"><li>
+Live with gusto and enthusiasm - Enjoy life while you may, Might be your last day, get excited about the adventure of living
+</li><li>
+Read an interesting book, you will become so absorbed, you’ll forget your despondency
+</li><li>
+Work up a tremendous sweat, depression and worry ooze out of the system with the sweat
+</li><li>
+Relax while you work, avoid the folly of hurry, rush and tension
+</li><li>
+Perspective- Do you really think you’ll be worrying about this 2 months from now?, No? Assume the attitude you’ll have 2 months from now
+</li></ul>
+</li><li>
+You endured that agonizing experience, remember? You hit rock bottom and survived. You’ll get through this. This is not your first rodeo, cowboy. This is not the first time you cried!
+</li><li>
+Don’t burn all the bridges - Try to keep your line of supplies open.
+</li><li>
+“If you “will turn that over to me and not worry about it, I will take care of it.”, “ Lord, I close the bargain right here.”
+</li><li>
+If you’ve hit bottom, and you haven’t died, you can’t go lower, try going up.
+</li><li>
+Give yourself a good old pep talk. On the futility of worry “What a fool you are to be worrying about something that hasn’t happened and may never happen. Has worry ever helped?”
+</li><li>
+The secret to being miserable is to have the leisure to bother about whether you are happy or not. Keep active, Keep busy!
+</li><li>
+Face that situation, fight and don’t give in.
+</li></ul>
+  <div class="end">♥</div>
+</main>
+</body>
+</html>
