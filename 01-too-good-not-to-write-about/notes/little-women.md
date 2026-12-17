@@ -2,7 +2,14 @@
 
 *Louisa May Alcott*
 
-📖 **Still reading.** These are the lines I've kept so far.
+**★★★★★** · finished 2026-12-16
+
+> I am so happy to have found this book, and so sad that I shall never find it afresh again.
+
+> Soo many quotes, so many things to say… Well, all I'll say is this book was about the Marches as much as it was about my own family. Just recently, having come across a book centered on such a complex plot as an octopus who is somewhat human, I felt, "This is soo complex, and I feel nothing." Then on to this, about normal life, and I felt almost like a part of the story… I'll stop blabbing now. If you are finding this for the first time, I am a bit jealous.
+
+> “The children are regular archangels, and I—well, I'm Jo, and never shall be anything else.”  
+> (How about we all aspire to be ourselves and bring down all pedestals?)
 
 📱 [Download the ebook for Apple Books](../ebooks/Little%20Women%20Notes.epub)
 

@@ -1,6 +1,6 @@
-# ♥ Fell in love
+# ♥ Too Good Not to Write About
 
-If I kept notes, I fell in love. These are the books I couldn't let go of without writing down what they gave me.
+Some books were too good not to write about. These are the ones I couldn't let go of without writing down what they gave me.
 
 | | Book | | |
 |---|---|---|---|
@@ -10,7 +10,7 @@ If I kept notes, I fell in love. These are the books I couldn't let go of withou
 | <img src="../site/covers/how-to-stop-worrying-and-start-living.jpg" width="70"> | **How to Stop Worrying and Start Living**<br>Dale Carnegie<br>★★★★☆ | [Read my notes](notes/how-to-stop-worrying-and-start-living.md) | [Ebook](ebooks/How%20to%20Stop%20Worrying%20and%20Start%20Living%20Notes.epub) |
 | <img src="../site/covers/the-4-hour-workweek.jpg" width="70"> | **The 4-Hour Workweek**<br>Tim Ferriss<br> | [Read my notes](notes/the-4-hour-workweek.md) | [Ebook](ebooks/The%204-Hour%20Workweek%20Notes.epub) |
 | <img src="../site/covers/the-odyssey.jpg" width="70"> | **The Odyssey**<br>Homer<br> | [Read my notes](notes/the-odyssey.md) | [Ebook](ebooks/The%20Odyssey%20Notes.epub) |
-| <img src="../site/covers/little-women.jpg" width="70"> | **Little Women**<br>Louisa May Alcott<br>📖 reading | [Read my notes](notes/little-women.md) | [Ebook](ebooks/Little%20Women%20Notes.epub) |
+| <img src="../site/covers/little-women.jpg" width="70"> | **Little Women**<br>Louisa May Alcott<br>★★★★★ | [Read my notes](notes/little-women.md) | [Ebook](ebooks/Little%20Women%20Notes.epub) |
 
 ### Reading the notes on iPhone
 1. Open an ebook link above and tap **Download** (or AirDrop the `.epub` from your laptop).

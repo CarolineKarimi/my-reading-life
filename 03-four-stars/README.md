@@ -56,7 +56,7 @@ John Steinbeck · ★★★★☆ · 2026-03-03
 ### How to Stop Worrying and Start Living
 Dale Carnegie · ★★★★☆ · 2026-01-25
 
-♥ **I kept notes:** [read them](../01-fell-in-love/notes/how-to-stop-worrying-and-start-living.md)
+♥ **I kept notes:** [read them](../01-too-good-not-to-write-about/notes/how-to-stop-worrying-and-start-living.md)
 
 <details><summary>My review</summary>
 

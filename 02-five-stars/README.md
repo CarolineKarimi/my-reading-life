@@ -1,11 +1,27 @@
 # ★★★★★ Five stars
 
-*Books that stayed with me.* · 40 books
+*Books that stayed with me.* · 41 books
+
+### Little Women
+Louisa May Alcott · ★★★★★ · 2026-12-16
+
+♥ **I kept notes:** [read them](../01-too-good-not-to-write-about/notes/little-women.md)
+
+<details><summary>My review</summary>
+
+> I am so happy to have found this book, and so sad that I shall never find it afresh again.
+
+> Soo many quotes, so many things to say… Well, all I'll say is this book was about the Marches as much as it was about my own family. Just recently, having come across a book centered on such a complex plot as an octopus who is somewhat human, I felt, "This is soo complex, and I feel nothing." Then on to this, about normal life, and I felt almost like a part of the story… I'll stop blabbing now. If you are finding this for the first time, I am a bit jealous.
+
+> “The children are regular archangels, and I—well, I'm Jo, and never shall be anything else.”  
+> (How about we all aspire to be ourselves and bring down all pedestals?)
+
+</details>
 
 ### Les Misérables
 Victor Hugo · ★★★★★ · 2026-07-27
 
-♥ **I kept notes:** [read them](../01-fell-in-love/notes/les-miserables.md)
+♥ **I kept notes:** [read them](../01-too-good-not-to-write-about/notes/les-miserables.md)
 
 <details><summary>My review</summary>
 
@@ -90,7 +106,7 @@ Michael Pollan · ★★★★★ · 2025-09-11
 ### Surely You’re Joking, Mr. Feynman!
 Richard P. Feynman · ★★★★★ · 2025-07-17
 
-♥ **I kept notes:** [read them](../01-fell-in-love/notes/surely-youre-joking-mr-feynman.md)
+♥ **I kept notes:** [read them](../01-too-good-not-to-write-about/notes/surely-youre-joking-mr-feynman.md)
 
 <details><summary>My review</summary>
 
@@ -103,7 +119,7 @@ Richard P. Feynman · ★★★★★ · 2025-07-17
 ### Walden
 Henry David Thoreau · ★★★★★ · 2025-07-13
 
-♥ **I kept notes:** [read them](../01-fell-in-love/notes/walden.md)
+♥ **I kept notes:** [read them](../01-too-good-not-to-write-about/notes/walden.md)
 
 <details><summary>My review</summary>
 
