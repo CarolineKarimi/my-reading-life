@@ -43,8 +43,3 @@ A shelf of everything I've read, rated, abandoned and fallen in love with.
 
 > A guest never forgets the host who has treated him kindly. — *The Odyssey*
 
-## Publishing the website
-
-1. Push this folder to a GitHub repository (e.g. `my-reading-life`).
-2. In the repo go to **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`.
-3. After a minute your shelf is live at `https://<your-username>.github.io/my-reading-life/`.
